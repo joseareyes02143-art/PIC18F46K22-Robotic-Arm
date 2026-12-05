@@ -78,6 +78,9 @@ Prototype development and firmware integration.
 ### Side View
 ![Side View](Images/robotic_arm_side.jpg)
 
+### Development Setup
+![development setup](Images/robotic_arm_development_setup.png)
+
 Additional documentation, hardware diagrams and experimental results will be added as the project evolves.
 
 ## Author
