@@ -53,6 +53,8 @@ The gripper is controlled independently through a push button.
 
 The robotic arm structure was designed and manufactured using 3D printing.
 
+![Robotic Arm Prototype](Images/robotic_arm_3d_model.png)
+
 The assembly integrates the mechanical structure, electronic components and servo actuators.
 
 ## Repository Structure
@@ -69,6 +71,15 @@ PIC18F46K22-Robotic-Arm/
 ## Project Status
 
 Prototype development and firmware integration.
+
+### Front View
+![Front View](Images/robotic_arm_front.jpg)
+
+### Side View
+![Side View](Images/robotic_arm_side.jpg)
+
+### Development Setup
+![development setup](Images/robotic_arm_development_setup.png)
 
 Additional documentation, hardware diagrams and experimental results will be added as the project evolves.
 
