@@ -1,2 +1,83 @@
-# PIC18F46K22-Robotic-Arm
-Embedded systems project: robotic arm controlled by PIC18F46K22, MPU6050 sensors and servo motors.
+# PIC18F46K22 Robotic Arm
+
+**Embedded Systems | Robotics | Digital Signal Processing**
+
+## Overview
+
+This project focuses on the development of a robotic arm controlled by a PIC18F46K22 microcontroller. The system integrates inertial sensors, servo motors and embedded firmware to control the movement of the robotic structure.
+
+The project combines mechanical design, electronic integration and embedded software development.
+
+## Main Features
+
+- PIC18F46K22 microcontroller-based control system.
+- MPU6050 inertial measurement sensors.
+- Servo motor position control.
+- I2C communication for sensor integration.
+- UART communication for serial data transmission.
+- Push-button-based gripper control.
+- Software limits for servo positioning.
+
+## Hardware Components
+
+| Component | Description |
+|---|---|
+| PIC18F46K22 | Main microcontroller |
+| MPU6050 (GY-521) | Inertial measurement sensors |
+| Servo motors | Robotic arm movement |
+| Push button | Gripper control |
+| 3D-printed structure | Mechanical assembly |
+
+## Software and Development Tools
+
+- MPLAB X IDE
+- MPLAB Code Configurator (MCC Classic)
+- XC8 Compiler
+- Embedded C
+- Proteus (circuit simulation and testing)
+
+## System Architecture
+
+The PIC18F46K22 acts as the central controller of the robotic arm.
+
+The MPU6050 sensors provide inertial measurements used to estimate the orientation of the robotic structure. The microcontroller processes these measurements and generates the corresponding servo control signals.
+
+The gripper is controlled independently through a push button.
+
+## Communication Protocols
+
+- **I2C:** Communication with MPU6050 sensors and compatible peripherals.
+- **UART:** Serial communication and data monitoring.
+
+## Mechanical Design
+
+The robotic arm structure was designed and manufactured using 3D printing.
+
+The assembly integrates the mechanical structure, electronic components and servo actuators.
+
+## Repository Structure
+
+```text
+PIC18F46K22-Robotic-Arm/
+├── Firmware/
+├── Hardware/
+├── Documentation/
+├── Images/
+└── README.md
+```
+
+## Project Status
+
+Prototype development and firmware integration.
+
+Additional documentation, hardware diagrams and experimental results will be added as the project evolves.
+
+## Author
+
+Jose Reyes
+
+Mechatronics Engineering Student
+
+## License
+
+License not yet assigned.
