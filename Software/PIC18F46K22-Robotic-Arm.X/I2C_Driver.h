@@ -33,15 +33,6 @@
 #include <stdint.h>
 #include <stdbool.h>
 
-/*
- * Controlador I2C propio para MSSP1 del PIC18F46K22.
- * FOSC = 8 MHz, SCL = 100 kHz.
- *
- * SYSTEM_Initialize() debe ejecutarse antes de I2C_Driver_Initialize().
- * El controlador utiliza los registros MSSP1 directamente y no utiliza
- * la maquina de estados I2C1_Master de MCC.
- */
-
 typedef enum
 {
     I2C_STATUS_OK = 0,
