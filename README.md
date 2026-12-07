@@ -118,7 +118,7 @@ The following images show the physical prototype and different stages of its dev
 
 ```text
 PIC18F46K22-Robotic-Arm/
-├── Software/
+├── Firmware/
 │   └── PIC18F46K22-Robotic-Arm.X/
 ├── Hardware/
 │   ├── CAD/
