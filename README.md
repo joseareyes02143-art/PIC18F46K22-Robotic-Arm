@@ -59,21 +59,21 @@ The circuit was developed and documented using Proteus and KiCad.
 
 The Proteus schematic represents the circuit configuration used during the simulation and testing stage of the project.
 
-![Proteus Schematic](../Images/proteus_schematic.png)
+![Proteus Schematic](Images/proteus_schematic.png)
 
 The PCB integrates the electronic connections required by the robotic arm control system. Its purpose is to organize the hardware connections and provide a structured interface between the microcontroller and the peripheral components.
 
 ### PCB Views
 
-![PCB](../Images/PCB.png)
+![PCB](Images/PCB.png)
 
-![PCB Front](../Images/PCB_Front.png)
+![PCB Front](Images/PCB_Front.png)
 
 ### KiCad Schematic
 
 The KiCad schematic provides an additional representation of the electronic design, allowing the circuit connections and component organization.
 
-![KiCad Schematic](../Images/kicad_schematic.png)
+![KiCad Schematic](Images/kicad_schematic.jpg)
 
 ## Mechanical Design
 
