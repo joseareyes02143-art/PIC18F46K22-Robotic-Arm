@@ -35,6 +35,7 @@ The project combines mechanical design, electronic integration and embedded soft
 - XC8 Compiler
 - Embedded C
 - Proteus (circuit simulation and testing)
+- KiCad
 
 ## System Architecture
 
@@ -48,6 +49,31 @@ The gripper is controlled independently through a push button.
 
 - **I2C:** Communication with MPU6050 sensors and compatible peripherals.
 - **UART:** Serial communication and data monitoring.
+
+## Electrical Design
+
+The electrical design of the robotic arm includes the circuit schematic, PCB implementation, and electronic system integration.
+The circuit was developed and documented using Proteus and KiCad.
+
+### Proteus Schematic
+
+The Proteus schematic represents the circuit configuration used during the simulation and testing stage of the project.
+
+![Proteus Schematic](../Images/proteus_schematic.png)
+
+The PCB integrates the electronic connections required by the robotic arm control system. Its purpose is to organize the hardware connections and provide a structured interface between the microcontroller and the peripheral components.
+
+### PCB Views
+
+![PCB Implementation1](../Images/PCB.png)
+
+![PCB Implementation2](../Images/PCB_Front.png)
+
+### KiCad Schematic
+
+The KiCad schematic provides an additional representation of the electronic design, allowing the circuit connections and component organization.
+
+![KiCad Schematic](../Images/kicad_schematic.png)
 
 ## Mechanical Design
 
