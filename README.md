@@ -65,9 +65,9 @@ The PCB integrates the electronic connections required by the robotic arm contro
 
 ### PCB Views
 
-![PCB Implementation](../Images/PCB.png)
+![PCB Implementation1](../Images/PCB.png)
 
-![PCB Implementation](../Images/PCB_Front.png)
+![PCB Implementation2](../Images/PCB_Front.png)
 
 ### KiCad Schematic
 
